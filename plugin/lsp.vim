@@ -235,6 +235,18 @@ if executable('gopls')
 				\	}]
 endif
 
+" Rust
+" 安装命令：rustup component add rust-analyzer
+" 确保 rust-analyzer 位于 PATH 中
+if executable('rust-analyzer')
+	let lspServers += [#{
+				\		filetype: ['rust'],
+				\		name: 'rust-analyzer',
+				\		path: 'rust-analyzer',
+				\		args: [],
+				\	}]
+endif
+
 " if executable('pyright-langserver')
 "     " pyright
 "     let lspServers += [#{
